@@ -1,2 +1,8 @@
 # Week-2-Loops-and-Lists
-Python internship tasks covering loops, lists and problem-solving
+
+
+Filename                          Program
+
+multiplication_table.py	          Objective 1
+student_marks.py	                Objective 2
+number_guessing_game.py	          Objective 3
